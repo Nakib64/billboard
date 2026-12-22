@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <rect width="400" height="400" fill="#e9f5db"/>
+  <circle cx="200" cy="200" r="120" fill="#f4c41c" opacity="0.35"/>
+  <path d="M128 246 Q128 118 200 118 Q272 118 272 246 Q272 308 200 308 Q128 308 128 246Z" fill="#ffffff" stroke="#1a1d22" stroke-width="8"/>
+  <path d="M174 126 Q180 78 206 94 Q212 68 232 98 Q242 90 236 122" fill="#c92a2a" stroke="#1a1d22" stroke-width="6" stroke-linejoin="round"/>
+  <circle cx="176" cy="204" r="9" fill="#1a1d22"/>
+  <circle cx="224" cy="204" r="9" fill="#1a1d22"/>
+  <path d="M176 244 Q202 260 228 236" fill="none" stroke="#1a1d22" stroke-width="7" stroke-linecap="round"/>
+  <text x="200" y="362" font-family="sans-serif" font-size="28" font-weight="900" fill="#1c5ea8" text-anchor="middle">ECOMMIST</text>
+</svg>

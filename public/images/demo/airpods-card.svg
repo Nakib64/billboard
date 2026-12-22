@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f28c5c"/>
+      <stop offset="50%" stop-color="#d4e09b"/>
+      <stop offset="100%" stop-color="#e59a5f"/>
+    </linearGradient>
+    <linearGradient id="cloth" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f5a572" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#b7d48c" stop-opacity="0.7"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#bg)"/>
+  <g stroke="url(#cloth)" stroke-width="26" opacity="0.65">
+    <line x1="-40" y1="80" x2="440" y2="20"/>
+    <line x1="-40" y1="160" x2="440" y2="100"/>
+    <line x1="-40" y1="240" x2="440" y2="180"/>
+    <line x1="-40" y1="320" x2="440" y2="260"/>
+    <line x1="-40" y1="400" x2="440" y2="340"/>
+  </g>
+  <!-- White earbuds -->
+  <ellipse cx="96" cy="255" rx="22" ry="18" fill="#f7f7f7" stroke="#d5d5d5" stroke-width="2"/>
+  <rect x="82" y="265" width="14" height="58" rx="7" transform="rotate(-14 82 265)" fill="#f7f7f7" stroke="#d5d5d5" stroke-width="2"/>
+  <ellipse cx="132" cy="285" rx="20" ry="17" fill="#f2f2f2" stroke="#d0d0d0" stroke-width="2"/>
+  <rect x="115" y="294" width="14" height="52" rx="7" transform="rotate(-70 115 294)" fill="#f2f2f2" stroke="#d0d0d0" stroke-width="2"/>
+  <!-- Black charging case -->
+  <rect x="155" y="135" width="190" height="165" rx="44" fill="#181b1f" shadow="true"/>
+  <rect x="155" y="135" width="190" height="165" rx="44" fill="none" stroke="#363b42" stroke-width="4"/>
+  <line x1="158" y1="196" x2="342" y2="196" stroke="#0d0f12" stroke-width="5"/>
+  <circle cx="250" cy="212" r="5" fill="#4ade80"/>
+  <rect x="180" y="148" width="140" height="20" rx="10" fill="#2c3138" opacity="0.55"/>
+</svg>
