@@ -219,7 +219,7 @@ export async function POST(req: NextRequest) {
         message: parsed.data.message,
         gift_by: parsed.data.giftBy || null,
         link_url: parsed.data.linkUrl || null,
-        email_private: 'admin@bangladeshivalomanush.com',
+        email_private: 'admin@bangladeshivalomanush.online',
         photo_url: parsed.data.photoUrl || null,
         billboard_color: parsed.data.billboardColor,
         sticker: parsed.data.sticker,

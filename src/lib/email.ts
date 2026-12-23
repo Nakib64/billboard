@@ -19,7 +19,7 @@ export async function sendReplacedOwnerEmail(replaced: AdminOwner, appBaseUrl: s
   ].join('\n');
 
   const resendKey = process.env.RESEND_API_KEY;
-  const fromEmail = process.env.EMAIL_FROM || 'no-reply@bangladeshivalomanush.com';
+  const fromEmail = process.env.EMAIL_FROM || 'no-reply@bangladeshivalomanush.online';
 
   if (resendKey) {
     try {

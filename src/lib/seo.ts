@@ -1,5 +1,5 @@
 export const SITE_URL =
-  (process.env.NEXT_PUBLIC_APP_URL || 'https://bangladeshivalomanush.com').replace(/\/+$/, '');
+  (process.env.NEXT_PUBLIC_APP_URL || 'https://bangladeshivalomanush.online').replace(/\/+$/, '');
 
 export const SITE_NAME = 'BangladeshiValoManush';
 export const SITE_NAME_BN = 'বাংলাদেশী ভালো মানুষ';
@@ -11,7 +11,7 @@ export const SITE_DESCRIPTION =
 export const SITE_KEYWORDS = [
   'BangladeshiValoManush',
   'Bangladeshi Valo Manush',
-  'bangladeshivalomanush.com',
+  'bangladeshivalomanush.online',
   'বাংলাদেশী ভালো মানুষ',
   'ভালো মানুষ',
   'বাংলাদেশের ভালো মানুষ',
